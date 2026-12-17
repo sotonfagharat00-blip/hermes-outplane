@@ -1,0 +1,2 @@
+FROM nousresearch/hermes-agent:v1.0.6
+CMD ["gateway", "run"]
